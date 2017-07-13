@@ -1,6 +1,8 @@
 Cinema Ticket Booking Program _(December 21, 2016)_
 
-You have to run Server.java first, and then ClientUI.java : D
+You have to run Server.java first, and then ClientUI.java :D
+Also, since it is using multi threading, you can book using more then one Client.
+But the booked seat updates only when you select the movie again, so be careful!
 
 When you cannot read Korean comments, try followings in Eclipse.
 1. Window > Preferences click
